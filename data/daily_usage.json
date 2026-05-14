@@ -1,0 +1,30 @@
+[
+  {
+    "id": "user_1777388070527_2026-04-28",
+    "user_id": "user_1777388070527",
+    "plan": "MAX",
+    "date": "2026-04-28",
+    "content_generation_count": 2,
+    "sentence_correction_count": 3,
+    "essay_feedback_count": 0,
+    "total_requests": 5,
+    "total_estimated_cost": 0.022654999999999998,
+    "duplicate_prompt_hits": 0,
+    "dual_model_count": 0,
+    "last_request_time": "2026-04-28T15:18:01.985Z"
+  },
+  {
+    "id": "user_1777388070527_2026-05-04",
+    "user_id": "user_1777388070527",
+    "plan": "MAX",
+    "date": "2026-05-04",
+    "content_generation_count": 1,
+    "sentence_correction_count": 0,
+    "essay_feedback_count": 0,
+    "total_requests": 1,
+    "total_estimated_cost": 0.019231,
+    "duplicate_prompt_hits": 0,
+    "dual_model_count": 0,
+    "last_request_time": "2026-05-04T15:18:32.905Z"
+  }
+]

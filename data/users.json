@@ -1,0 +1,11 @@
+[
+  {
+    "id": "user_1777388070527",
+    "name": "Emrullah Güven",
+    "email": "memrullahguven@gmail.com",
+    "passwordHash": "859c39a383717f8f9d3d44245b02bab77aa1774dba9691c463a54f61ddd12868",
+    "plan": "MAX",
+    "created_at": "2026-04-28T14:54:30.527Z",
+    "subscription_status": "active"
+  }
+]

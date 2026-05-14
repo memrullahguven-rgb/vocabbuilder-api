@@ -1,0 +1,18 @@
+[
+  {
+    "id": "user_1777388070527_2026-04",
+    "user_id": "user_1777388070527",
+    "month": "2026-04",
+    "input_tokens": 2719,
+    "output_tokens": 9720,
+    "total_estimated_cost": 0.022654999999999998
+  },
+  {
+    "id": "user_1777388070527_2026-05",
+    "user_id": "user_1777388070527",
+    "month": "2026-05",
+    "input_tokens": 1339,
+    "output_tokens": 8445,
+    "total_estimated_cost": 0.019231
+  }
+]
